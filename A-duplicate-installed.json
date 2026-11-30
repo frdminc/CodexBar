@@ -1,0 +1,20 @@
+{
+  "tested_at": "2026-11-29T10:45:19.218604-05:00",
+  "command": "open -n -g -W <second app>; then run its packaged executable directly",
+  "before": [
+    {
+      "pid": 85619,
+      "bundle": "/Applications/CodexBar.app"
+    }
+  ],
+  "open_exit": 0,
+  "open_wait_seconds": 0.632,
+  "direct_exit": 0,
+  "direct_wait_seconds": 0.019,
+  "after": [
+    {
+      "pid": 85619,
+      "bundle": "/Applications/CodexBar.app"
+    }
+  ]
+}

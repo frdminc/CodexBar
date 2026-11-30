@@ -1,0 +1,13 @@
+PR head 71df98fa2bd4ca7c63782f6e4951079d7368b050
+Command: /usr/bin/swift test -j 3 --filter CodexBarLaunchModeTests
+Exit: 0
+✔ Test "app allocator policy does not remain in the inherited environment" passed after 0.001 seconds.
+✔ Test "hook event launch skips application initialization" passed after 0.004 seconds.
+✔ Test "similar argument still starts the application" passed after 0.004 seconds.
+✔ Test "hook event is recognized among other arguments" passed after 0.004 seconds.
+✔ Test "a second launch yields to the running instance" passed after 0.006 seconds.
+✔ Test "normal launch starts the application" passed after 0.006 seconds.
+✔ Test "the first launch holds the single instance lock" passed after 0.005 seconds.
+✔ Test "allow multiple instances bypasses the lock" passed after 0.006 seconds.
+✔ Suite CodexBarLaunchModeTests passed after 0.006 seconds.
+✔ Test run with 8 tests in 1 suite passed after 0.007 seconds.

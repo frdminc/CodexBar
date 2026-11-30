@@ -1,0 +1,1286 @@
+bg: <worktree> runs full suites and builds on CI (load-watch ci); djbclark's approval ticket 5345ec7e until Sun Nov 29 2026 11:45 AM EST covers this local run (bgrun approve-local status).
+bg: <worktree> runs full suites and builds on CI (load-watch ci); djbclark's approval ticket 5345ec7e until Sun Nov 29 2026 11:45 AM EST covers this local run (bgrun approve-local status).
+bg: holding for load or memory churn above the load-watch limit (load 19.48) (10 cores); will wait up to 6 h (normal: do not kill or retry)
+Another instance of SwiftPM (PID: 18228) is already running using '<worktree>/.build', waiting until that process has finished execution...Building for production...
+[Computing dependencies]
+[Pre-planning 1 / 770]
+[Planning 609 / 770]
+[Planning deferred tasks]
+[Starting]
+[132 / 630]
+[178 / 630] CodexBar_CodexBarWidget
+[196 / 630] CodexBar_CodexBarCore
+[260 / 630] CodexBar_CodexBarCore
+[278 / 638] Logging
+[279 / 638] KeyboardShortcuts
+[280 / 655] Crypto
+[281 / 696] Commander
+[283 / 815] AdaptiveRefreshCore
+[283 / 817] CodexBarClaudeWatchdog-product
+[289 / 854]
+[295 / 854]
+[301 / 854]
+[307 / 854]
+[314 / 854]
+[320 / 854]
+[323 / 854]
+[327 / 854]
+[331 / 854]
+[335 / 854]
+[339 / 854]
+[341 / 854]
+[342 / 854]
+[344 / 854]
+[346 / 854]
+[350 / 854]
+[354 / 854]
+[359 / 854]
+[362 / 854]
+[367 / 854]
+[371 / 854]
+[374 / 854]
+[377 / 854]
+[378 / 854]
+[382 / 854]
+[384 / 854]
+[386 / 854]
+[388 / 854]
+[390 / 854]
+[392 / 854]
+[394 / 854]
+[400 / 854]
+[404 / 854]
+[405 / 854]
+[409 / 854]
+[411 / 854]
+[415 / 854]
+[416 / 854]
+[417 / 854]
+[419 / 854] Crypto
+[423 / 854] Crypto
+[429 / 854]
+[430 / 854]
+[433 / 854]
+[435 / 854]
+[436 / 854]
+[438 / 854] Logging
+[446 / 854] AdaptiveRefreshCore
+[447 / 854]
+[447 / 854] CodexBarClaudeWatchdog-product
+[451 / 854]
+[457 / 854]
+[459 / 854]
+[462 / 854]
+[463 / 854]
+[465 / 854]
+[469 / 854] KeyboardShortcuts
+[470 / 854]
+[472 / 854]
+[473 / 854]
+[475 / 854]
+[477 / 854]
+[479 / 854]
+[480 / 854]
+[482 / 854]
+[483 / 854]
+[492 / 854]
+[495 / 854]
+[498 / 854]
+[499 / 854]
+[502 / 854]
+[503 / 854]
+[506 / 854]
+[508 / 854] Vortex_Vortex
+[512 / 854] SweetCookieKit
+[516 / 854]
+[520 / 854]
+[521 / 854] Logging
+[522 / 854] Logging
+[524 / 854] Logging-product
+[525 / 854] Logging-product
+[562 / 854] CodexBar_CodexBarCore
+[591 / 854] CodexBarClaudeWatchdog-product
+[592 / 854] CQuickJS
+[602 / 869]
+[607 / 869]
+[609 / 869]
+[613 / 869] CQuickJS
+[616 / 869] CQuickJS
+[626 / 869] CodexBar_CodexBarWidget
+[680 / 869] CodexBar_CodexBar
+[686 / 869] CQuickJS
+In file included from <worktree>/Sources/CQuickJS/libunicode.c:30:
+<worktree>/Sources/CQuickJS/include/cutils.h:732:11: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+  732 |     len = strlen(buf);
+      |         ~ ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libunicode.c:1088:26: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 1088 |     buf_len = dbuf->size / sizeof(int);
+      |             ~ ~~~~~~~~~~~^~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libunicode.c:1697:31: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 1697 |         gc_mask = (uint64_t)1 << gc_idx;
+      |                 ~ ~~~~~~~~~~~~^~~~~~~~~
+3 warnings generated.
+In file included from <worktree>/Sources/CQuickJS/libregexp.c:31:
+<worktree>/Sources/CQuickJS/include/cutils.h:732:11: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+  732 |     len = strlen(buf);
+      |         ~ ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:645:24: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+  645 |     pos = s->byte_code.size;
+      |         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:654:24: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+  654 |     pos = s->byte_code.size;
+      |         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:664:24: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+  664 |     pos = s->byte_code.size;
+      |         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:675:24: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+  675 |     pos = s->byte_code.size;
+      |         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:730:12: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+  730 |     return v;
+      |     ~~~~~~ ^
+<worktree>/Sources/CQuickJS/libregexp.c:1036:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1036 |         if (re_string_add(cr, str.size / 4, (uint32_t *)str.buf)) {
+      |             ~~~~~~~~~~~~~     ~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/libregexp.c:1359:73: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 1359 |                 put_u32(s->byte_code.buf + split_pos, s->byte_code.size - (split_pos + 4));
+      |                 ~~~~~~~                               ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:1375:73: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 1375 |                 put_u32(s->byte_code.buf + split_pos, s->byte_code.size - (split_pos + 4));
+      |                 ~~~~~~~                               ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:1384:74: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 1384 |             put_u32(s->byte_code.buf + last_match_pos, s->byte_code.size - (last_match_pos + 4));
+      |             ~~~~~~~                                    ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:1916:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1916 |         last_atom_start = s->byte_code.size;
+      |                         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:1954:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1954 |                 last_atom_start = s->byte_code.size;
+      |                                 ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:1989:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1989 |                 last_atom_start = s->byte_code.size;
+      |                                 ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2016:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2016 |                     last_atom_start = s->byte_code.size;
+      |                                     ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2030:67: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 2030 |                 put_u32(s->byte_code.buf + pos, s->byte_code.size - (pos + 4));
+      |                 ~~~~~~~                         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2061:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2061 |             last_atom_start = s->byte_code.size;
+      |                             ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2128:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2128 |                 last_atom_start = s->byte_code.size;
+      |                                 ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2186:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2186 |                 last_atom_start = s->byte_code.size;
+      |                                 ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2198:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2198 |         last_atom_start = s->byte_code.size;
+      |                         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2218:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2218 |         last_atom_start = s->byte_code.size;
+      |                         ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2317:74: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2315 |                     re_need_check_adv_and_capture_init(&need_capture_init,
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2316 |                                                        s->byte_code.buf + last_atom_start,
+ 2317 |                                                        s->byte_code.size - last_atom_start);
+      |                                                        ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2334:41: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2334 |                 len = s->byte_code.size - last_atom_start;
+      |                     ~ ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2462:26: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2462 |     start = s->byte_code.size;
+      |           ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2468:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2468 |         len = s->byte_code.size - start;
+      |             ~ ~~~~~~~~~~~~~~~~~~^~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2491:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2491 |         len = s->byte_code.size - (pos + 4);
+      |             ~ ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2643:76: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2643 |     register_count = compute_register_count(s->byte_code.buf, s->byte_code.size);
+      |                      ~~~~~~~~~~~~~~~~~~~~~~                   ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2652:31: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 2651 |     put_u32(s->byte_code.buf + RE_HEADER_BYTECODE_LEN,
+      |     ~~~~~~~
+ 2652 |             s->byte_code.size - RE_HEADER_LEN);
+      |             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/libregexp.c:2670:26: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 2670 |     *plen = s->byte_code.size;
+      |           ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/libregexp.c:3128:48: warning: implicit conversion loses integer precision: 'uintptr_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 3128 |                 val2 = (uintptr_t)capture[idx] - 1;
+      |                      ~ ~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/libregexp.c:3150:48: warning: implicit conversion loses integer preci[687 / 869] CQuickJS
+sion: 'uintptr_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 3150 |                 val2 = (uintptr_t)capture[idx] - 1;
+      |                      ~ ~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/libregexp.c:3419:11: warning: implicit conversion loses integer precision: 'intptr_t' (aka 'long') to 'int' [-Wshorten-64-to-32]
+ 3419 |     ret = lre_exec_backtrack(s, capture, bc_buf + RE_HEADER_LEN, cptr);
+      |         ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+31 warnings generated.
+In file included from <worktree>/Sources/CQuickJS/dtoa.c:35:
+<worktree>/Sources/CQuickJS/include/cutils.h:732:11: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+  732 |     len = strlen(buf);
+      |         ~ ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:99:19: warning: implicit conversion loses integer precision: 'dlimb_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+   99 |         tabr[i] = t;
+      |                 ~ ^
+<worktree>/Sources/CQuickJS/dtoa.c:111:46: warning: implicit conversion loses integer precision: 'dlimb_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  111 |     return (((dlimb_t)a1 << LIMB_BITS) | a0) / d;
+      |     ~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/dtoa.c:143:22: warning: implicit conversion loses integer precision: 'dlimb_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  143 |         tabr[i] = a1 / b;
+      |                 ~ ~~~^~~
+<worktree>/Sources/CQuickJS/dtoa.c:283:13: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  283 |         r = pow_ui(a, b);
+      |           ~ ^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:424:17: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  424 |     r->tab[0] = m;
+      |               ~ ^
+<worktree>/Sources/CQuickJS/dtoa.c:485:36: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+  485 |         return ((int64_t)a * mult) >> MUL_LOG2_RADIX_BASE_LOG2;
+      |         ~~~~~~ ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:534:17: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+  534 |     for(i = len - 1; i >= 0; i--) {
+      |           ~ ~~~~^~~
+<worktree>/Sources/CQuickJS/dtoa.c:618:28: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  618 |         return u32toa(buf, n);
+      |                ~~~~~~      ^
+<worktree>/Sources/CQuickJS/dtoa.c:627:21: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  627 |             n2 = n1 / 1000000000;
+      |                ~ ~~~^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:635:27: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  635 |             u32toa_len(q, n1, 9);
+      |             ~~~~~~~~~~    ^~
+<worktree>/Sources/CQuickJS/dtoa.c:638:28: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  638 |             q += u32toa(q, n1);
+      |                  ~~~~~~    ^~
+<worktree>/Sources/CQuickJS/dtoa.c:640:23: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  640 |         u32toa_len(q, n, 9);
+      |         ~~~~~~~~~~    ^
+<worktree>/Sources/CQuickJS/dtoa.c:907:25: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+  907 |                     b = pow_ui(radix1, n);
+      |                       ~ ^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:1316:14: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 1316 |     return q - buf;
+      |     ~~~~~~ ~~^~~~~
+<worktree>/Sources/CQuickJS/dtoa.c:1494:29: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 1494 |         mpb_mul1_base(tmp0, pow_ui(radix, limb_digit_count), cur_limb);
+      |         ~~~~~~~~~~~~~       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+16 warnings generated.
+[688 / 869] CodexBar_CodexBar
+[742 / 869] CodexBar_CodexBar
+[773 / 869] CodexBar_CodexBar
+[803 / 870] AdaptiveReplayKit
+[805 / 871] Vortex
+[824 / 872] KeyboardShortcuts
+[828 / 873] KeyboardShortcuts
+[830 / 873] AdaptiveReplayCLI-product
+[831 / 873] AdaptiveReplayCLI-product
+[831 / 873]
+[832 / 873] CQuickJS
+In file included from <worktree>/Sources/CQuickJS/quickjs.c:45:
+<worktree>/Sources/CQuickJS/include/cutils.h:732:11: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+  732 |     len = strlen(buf);
+      |         ~ ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:1617:25: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 1617 |         return js_int32(v);
+      |                ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:1718:31: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1718 |         return (size + 7) / 8 - 2;
+      |         ~~~~~~ ~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:1720:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1720 |         return (size + 15) / 16 + 6;
+      |         ~~~~~~ ~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:1722:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 1722 |         return (size + 31) / 32 + 14;
+      |         ~~~~~~ ~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:2444:22: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 2444 |     rt->dump_flags = flags;
+      |                    ~ ^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:2557:25: warning: implicit conversion loses integer precision: 'uintptr_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 2557 |     return (uintptr_t)p >> 1;
+      |     ~~~~~~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:2883:22: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 2883 |     ctx->hash_seed = xorshift64star(&ctx->random_state);
+      |                    ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:3204:21: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 3204 |                 n = n64;
+      |                   ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:3221:23: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 3221 |     return h ^ hash32(len);
+      |                ~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:3231:23: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 3231 |     return h ^ hash32(len);
+      |                ~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:3371:15: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 3371 |         len = strlen(p);
+      |             ~ ^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:3742:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 3742 |         JSValue val = js_new_string8_len(ctx, buf, len);
+      |                       ~~~~~~~~~~~~~~~~~~           ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:3757:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 3757 |         JSValue val = js_new_string8_len(ctx, buf, len);
+      |                       ~~~~~~~~~~~~~~~~~~           ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:3867:45: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 3867 |         return js_new_string8_len(ctx, buf, len);
+      |                ~~~~~~~~~~~~~~~~~~           ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:4249:11: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 4249 |     len = strlen(class_def->class_name);
+      |         ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:4284:41: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 4284 |     return js_new_string8_len(ctx, str, strlen(str));
+      |            ~~~~~~~~~~~~~~~~~~           ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:4614:58: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 4614 |     return string_buffer_write8(s, (const uint8_t *)str, strlen(str));
+      |            ~~~~~~~~~~~~~~~~~~~~                          ^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:4752:36: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 4752 |         str = js_alloc_string(ctx, len, 0);
+      |               ~~~~~~~~~~~~~~~      ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:4760:36: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 4760 |         str = js_alloc_string(ctx, len, 0);
+      |               ~~~~~~~~~~~~~~~      ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:4769:36: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 4769 |         str = js_alloc_string(ctx, len, 1);
+      |               ~~~~~~~~~~~~~~~      ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:4787:32: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 4787 |     str = js_alloc_string(ctx, len, 1);
+      |           ~~~~~~~~~~~~~~~      ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:4807:12: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 4807 |     len1 = strlen(str1);
+      |          ~ ^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:4808:12: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 4808 |     len3 = strlen(str3);
+      |          ~ ^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:4947:22: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 4947 |     str_new->len = q - str8(str_new);
+      |                  ~ ~~^~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:5611:19: warning: implicit conversion loses integer precision: 'uintptr_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 5611 |     int shift = 1 + clz_uintptr(mask+1);
+      |         ~~~~~   ~~^~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:5629:23: warning: implicit conversion loses integer precision: 'uintptr_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 5629 |     h = shape_hash(1, (uintptr_t)proto);
+      |         ~~~~~~~~~~    ^~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:7888:49: warning: implicit conversion loses integer precision: 'const size_t' (aka 'const unsigned long') to 'unsigned int' [-Wshorten-64-to-32]
+ 7888 |             unsigned int size = object_types[i].size;
+      |                          ~~~~   ~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:7891:38: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'unsigned int' [-Wshorten-64-to-32]
+ 7891 |                 unsigned int size1 = js_malloc_usable_size_rt(rt, p);
+      |                              ~~~~~   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:8057:24: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 8057 |             return ptr - buf;
+      |             ~~~~~~ ~~~~^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:8309:52: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 8309 |                 pc = sf->cur_pc - b->byte_code_buf - 1;
+      |                    ~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10091:47: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 10091 |         if (js_get_fast_array_element(ctx, p, idx, pval))
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~         ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10121:47: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 10121 |         if (js_get_fast_array_element(ctx, p, idx, &val))
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~         ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10272:31: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 10272 |                 lpr_idx = lpr - get_shape_prop(sh);
+       |                         ~ ~~~~^~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:10521:39: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 10521 |         if (expand_fast_array(ctx, p, len) < 0) {
+       |             ~~~~~~~~~~~~~~~~~         ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10525:28: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 10525 |         p->u.array.count = len;
+       |                          ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10529:54: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 10529 |         set_value(ctx, &p->prop[0].u.value, js_int32(len));
+       |                                             ~~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:10987:60: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 10987 |         return JS_SetPropertyValue(ctx, this_obj, js_int32(idx), val,
+       |                                                   ~~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:11181:29: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 11181 |                 idx = *pprs - get_shape_prop(sh);
+       |                     ~ ~~~~~~^~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:11950:64: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 11950 |         return JS_DeleteProperty(ctx, obj, __JS_AtomFromUInt32(idx), flags);
+       |                                            ~~~~~~~~~~~~~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:12332:18: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 12332 |     return p - 1 - p_start;
+       |     ~~~~~~ ~~~~~~^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:12421:19: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12421 |         tabr[i] = t;
+       |                 ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12434:22: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12434 |         tabr[i] = a1 / b;
+       |                 ~ ~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:12450:19: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12450 |         tabr[i] = t;
+       |                 ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12482:19: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12482 |         tabr[i] = t;
+       |                 ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12494:52: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12494 |     return (((js_dlimb_t)a1 << JS_LIMB_BITS) | a0) / d;
+       |     ~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:12537:26: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12537 |             tabr[i] = a1 / b;
+       |                     ~ ~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:12588:20: warning: implicit conversion loses integer precision: 'js_dlimb_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12588 |             q = al / b1;
+       |               ~ ~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:12678:21: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12678 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12681:21: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12681 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12723:38: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'js_slimb_t' (aka 'int') [-Wshorten-64-to-32]
+ 12723 |         return js_bigint_new_si(ctx, a);
+       |                ~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:12729:21: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12729 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12744:21: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12744 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12758:21: warning: implicit conversion loses integer precision: 'js_sdlimb_t' (aka 'long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12758 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:12763:21: warning: implicit conversion loses integer precision: 'js_sdlimb_t' (aka 'long long') to 'js_limb_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 12763 |         r->tab[0] = a;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:13179:17: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 13179 |             e = e1;
+       |               ~ ^~
+<worktree>/Sources/CQuickJS/quickjs.c:13488:16: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 13488 |     n_digits = n_digits1;
+       |              ~ ^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:13637:15: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 13637 |         len = i64toa_radix(buf, JS_VALUE_GET_SHORT_BIG_INT(val), radix);
+       |             ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:13722:50: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 13722 |         res = js_new_string8_len(ctx, q, buf_end - q);
+       |               ~~~~~~~~~~~~~~~~~~         ~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:13876:13: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 13876 |     len = p - p_start;
+       |         ~ ~~^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:14409:27: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 14409 |                     res = lrint(d);
+       |                         ~ ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:14607:45: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 14607 |         return js_new_string8_len(ctx, buf, len);
+       |                ~~~~~~~~~~~~~~~~~~           ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:15048:41: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15048 |         return __JS_NewShortBigInt(ctx, v);
+       |                ~~~~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:15061:41: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15061 |         return __JS_NewShortBigInt(ctx, v);
+       |                ~~~~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:15242:53: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15242 |                 sp[-1] = __JS_NewShortBigInt(ctx, v + 1);
+       |                          ~~~~~~~~~~~~~~~~~~~      ~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:15247:53: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15247 |                 sp[-1] = __JS_NewShortBigInt(ctx, v - 1);
+       |                          ~~~~~~~~~~~~~~~~~~~      ~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:15424:47: warning: implicit conversion loses integer precision: 'js_sdlimb_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15424 |             sp[-2] = __JS_NewShortBigInt(ctx, v);
+       |                      ~~~~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:15593:47: warning: implicit conversion loses integer precision: 'js_sdlimb_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 15593 |             sp[-2] = __JS_NewShortBigInt(ctx, v);
+       |                      ~~~~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:15739:21: warning: implicit conversion loses integer precision: 'js_sdlimb_t' (aka 'long long') to 'js_slimb_t' (aka 'int') [-Wshorten-64-to-32]
+ 15739 |                 v = vd;
+       |                   ~ ^~
+<worktree>/Sources/CQuickJS/quickjs.c:19255:58: warning: implicit conversion loses integer precision: 'long' to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 19255 |                 sp[0] = JS_NewCatchOffset(ctx, pc + diff - b->byte_code_buf);
+       |                         ~~~~~~~~~~~~~~~~~      ~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:19265:41: warning: implicit conversion loses integer precision: 'long' to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 19265 |                 sp[0] = js_int32(pc + 4 - b->byte_code_buf);
+       |                         ~~~~~~~~ ~~~~~~~^~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:20116:43: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 20116 |                         sp[-2] = js_int32(r);
+       |                                  ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:20159:40: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 20159 |                         *pv = js_int32(r);
+       |                               ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:20198:43: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 20198 |                         sp[-2] = js_int32(r);
+       |                                  ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:20243:39: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 20243 |                     sp[-2] = js_int32(r);
+       |                              ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:23322:49: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 23322 |                 s->col_num = max_int(1, s->mark - s->eol);
+       |                              ~~~~~~~    ~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:23542:43: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 23542 |     s->token.col_num = max_int(1, s->mark - s->eol);
+       |                        ~~~~~~~    ~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:23560:25: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 23560 |     int position = curp - s->buf_start;
+       |         ~~~~~~~~   ~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:23598:52: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 23598 |             if (string_buffer_write8(b, p_start, p - p_start))
+       |                 ~~~~~~~~~~~~~~~~~~~~             ~~^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:23864:32: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 23864 |     s->token.col_num = s->mark - s->eol;
+       |                      ~ ~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:24052:31: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 24052 |     fd->last_opcode_pos = bc->size;
+       |                         ~ ~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:24110:66: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 24110 |     s->cur_func->label_slots[label].pos = s->cur_func->byte_code.size;
+       |                                         ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:24119:70: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 24119 |         s->cur_func->label_slots[label].pos = s->cur_func->byte_code.size;
+       |                                             ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:24120:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 24120 |         return s->cur_func->byte_code.size - 4;
+       |         ~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:25622:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 25622 |     ctor_cpool_offset = fd->byte_code.size;
+       |                       ~ ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:25968:38: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 25968 |     ctor_fd->source_len = s->buf_ptr - class_start_ptr;
+       |                         ~ ~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:26631:41: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 26631 |     start_addr = s->cur_func->byte_code.size;
+       |                ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:26645:42: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 26645 |     assign_addr = s->cur_func->byte_code.size;
+       |                 ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:27098:33: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 27098 |                     emit_u32(s, v);
+       |                     ~~~~~~~~    ^
+<worktree>/Sources/CQuickJS/quickjs.c:29094:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29094 |     pos_next = s->cur_func->byte_code.size;
+       |              ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29206:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29206 |     pos_expr = s->cur_func->byte_code.size;
+       |              ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29281:31: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29281 |         int offset = bc->size - pos_next;
+       |             ~~~~~~   ~~~~~~~~~^~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29288:49: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29288 |         s->cur_func->last_opcode_pos = bc->size - 5;
+       |                                      ~ ~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:29776:51: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29776 |                 pos_cont = s->cur_func->byte_code.size;
+       |                          ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29787:47: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29787 |             pos_body = s->cur_func->byte_code.size;
+       |                      ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29800:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29800 |                 int offset = bc->size - pos_cont;
+       |                     ~~~~~~   ~~~~~~~~~^~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:29807:57: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29807 |                 s->cur_func->last_opcode_pos = bc->size - 5;
+       |                                              ~ ~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:29937:69: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 29937 |                     default_label_pos = s->cur_func->byte_code.size - 4;
+       |                                       ~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:30619:17: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 30619 |         len = r - base_name;
+       |             ~ ~~^~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:30623:34: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 30623 |     cap = len + strlen(name) + 1 + 1;
+       |         ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:33083:67: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 33083 |     free_bytecode_atoms(ctx->rt, fd->byte_code.buf, fd->byte_code.size,
+       |     ~~~~~~~~~~~~~~~~~~~                             ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:34324:47: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 34324 |         s->label_slots[label_done].pos2 = bc->size;
+       |                                         ~ ~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35045:47: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35045 |         s->label_slots[label_next].pos2 = bc->size;
+       |                                         ~ ~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35135:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35135 |     cc.bc_len = bc_len = s->byte_code.size;
+       |                        ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35330:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35330 |                 ls->pos2 = bc_out.size + opcode_info[op].size;
+       |                          ~ ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35423:75: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35423 |                                 s->label_slots[label_catch].pos2 = bc_out.size;
+       |                                                                  ~ ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35429:73: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35429 |                                 s->label_slots[label_end].pos2 = bc_out.size;
+       |                                                                ~ ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35782:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35782 |     cc.bc_len = bc_len = s->byte_code.size;
+       |                        ~ ~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35884:35: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 35884 |                 ls->addr = bc_out.size;
+       |                          ~ ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35917:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 35917 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35923:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 35923 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:35953:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 35953 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36001:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36001 |             add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |             ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36011:35: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 36011 |             jp->pos = bc_out.size + 1;
+       |                     ~ ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36021:57: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36021 |                     if (!add_reloc(ctx, ls, bc_out.size - 1, 1))
+       |                          ~~~~~~~~~          ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36030:57: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36030 |                     if (!add_reloc(ctx, ls, bc_out.size - 2, 2))
+       |                          ~~~~~~~~~          ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36035:51: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 36035 |                 int diff = ls->addr - bc_out.size - 1;
+       |                     ~~~~   ~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36052:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36052 |             dbuf_put_u32(&bc_out, ls->addr - bc_out.size);
+       |             ~~~~~~~~~~~~          ~~~~~~~~~^~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36055:53: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36055 |                 if (!add_reloc(ctx, ls, bc_out.size - 4, 4))
+       |                      ~~~~~~~~~          ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36075:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36075 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36079:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 36079 |                 jp->pos = bc_out.size + 5;
+       |                         ~ ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36083:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36083 |                 dbuf_put_u32(&bc_out, ls->addr - bc_out.size);
+       |                 ~~~~~~~~~~~~          ~~~~~~~~~^~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36086:57: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36086 |                     if (!add_reloc(ctx, ls, bc_out.size - 4, 4))
+       |                          ~~~~~~~~~          ~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:36107:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36107 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36116:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36116 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36161:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36161 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36179:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36179 |             add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |             ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36195:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36195 |                         add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                         ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36210:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36210 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36223:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36223 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36243:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36243 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36272:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36272 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36286:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36286 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36295:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36295 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36311:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36311 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36340:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36340 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36374:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36374 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36386:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36386 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36405:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36405 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36420:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36420 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36431:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36431 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36436:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36436 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36445:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36445 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36459:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36459 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36464:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36464 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36491:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36491 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36499:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36499 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36509:48: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36509 |                     add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                     ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36536:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36536 |                         add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                         ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36546:52: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36546 |                         add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                         ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36562:44: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36562 |                 add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |                 ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36572:40: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 36572 |             add_pc2line_info(s, bc_out.size, line_num, col_num);
+       |             ~~~~~~~~~~~~~~~~    ~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:36745:31: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 36745 |     s->bc_len = fd->byte_code.size;
+       |               ~ ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37037:65: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 37037 |         dump_byte_code(ctx, 1, fd->byte_code.buf, fd->byte_code.size,
+       |         ~~~~~~~~~~~~~~                            ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37052:65: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 37052 |         dump_byte_code(ctx, 2, fd->byte_code.buf, fd->byte_code.size,
+       |         ~~~~~~~~~~~~~~                            ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37083:38: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 37083 |     b->byte_code_len = fd->byte_code.size;
+       |                      ~ ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37123:34: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 37123 |     b->pc2line_len = fd->pc2line.size;
+       |                    ~ ~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37797:42: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 37797 |             fd->source_len = s->last_ptr - ptr;
+       |                            ~ ~~~~~~~~~~~~^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:37835:37: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 37835 |         fd->source_len = s->buf_ptr - ptr;
+       |                        ~ ~~~~~~~~~~~^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:38115:39: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 38115 |     s->mark = s->buf_ptr + min_int(1, input_len);
+       |                            ~~~~~~~    ^~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:39278:26: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 39278 |     atoms_size = s->dbuf.size;
+       |                ~ ~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:39643:57: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 39642 |             dump_single_byte_code(s->ctx, bc_buf + pos, b,
+       |             ~~~~~~~~~~~~~~~~~~~~~
+ 39643 |                                   s->ptr - s->buf_start - len);
+       |                                   ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:40667:28: warning: implicit conversion loses integer precision: 'unsigned long' to 'int' [-Wshorten-64-to-32]
+ 40667 |         len = strlen(name) - 1;
+       |             ~ ~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:43154:36: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 43154 |                 args[1] = js_int32(k);
+       |                           ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:43187:36: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 43187 |                 args[1] = js_int32(k);
+       |                           ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:43199:58: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 43199 |     if (JS_SetProperty(ctx, r, JS_ATOM_length, js_uint32(k)) < 0)
+       |                                                ~~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:43577:28: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 43577 |         args[1] = js_int32(len);
+       |                   ~~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:43633:60: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 43633 |                 if (JS_SetPropertyValue(ctx, ret, js_int32(k), res, JS_PROP_THROW) < 0)
+       |                                                   ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:43656:28: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 43656 |         args[1] = js_int32(n);
+       |                   ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:44101:45: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 44101 |         el = JS_GetPropertyUint32(ctx, obj, i);
+       |              ~~~~~~~~~~~~~~~~~~~~           ^
+<worktree>/Sources/CQuickJS/quickjs.c:45882:63: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 45882 |     if (JS_SetProperty(ctx, result, JS_ATOM_length, js_uint32(idx)) < 0)
+       |                                                     ~~~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:46630:15: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 46630 |         len = i64toa_radix(buf1, JS_VALUE_GET_INT(val), base);
+       |             ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:47233:30: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47233 |     q = js_alloc_string(ctx, len, is_wide_char);
+       |         ~~~~~~~~~~~~~~~      ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:47885:36: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47885 |         e = string_indexof(sp, rp, q);
+       |             ~~~~~~~~~~~~~~         ^
+<worktree>/Sources/CQuickJS/quickjs.c:47888:39: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47888 |         T = js_sub_string(ctx, sp, p, e);
+       |             ~~~~~~~~~~~~~             ^
+<worktree>/Sources/CQuickJS/quickjs.c:47888:36: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47888 |         T = js_sub_string(ctx, sp, p, e);
+       |             ~~~~~~~~~~~~~          ^
+<worktree>/Sources/CQuickJS/quickjs.c:47897:35: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47897 |     T = js_sub_string(ctx, sp, p, s);
+       |         ~~~~~~~~~~~~~             ^
+<worktree>/Sources/CQuickJS/quickjs.c:47897:32: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 47897 |     T = js_sub_string(ctx, sp, p, s);
+       |         ~~~~~~~~~~~~~          ^
+<worktree>/Sources/CQuickJS/quickjs.c:48093:9: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 48093 |     n = val;
+       |       ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:49176:26: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 49176 |     return -tm.tm_gmtoff / 60;
+       |     ~~~~~~ ~~~~~~~~~~~~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49605:43: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 49605 |     return js_new_string8_len(ctx, str, p - str);
+       |            ~~~~~~~~~~~~~~~~~~           ~~^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49772:32: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 49771 |         rc = lre_exec(capture, re_bytecode,
+       |              ~~~~~~~~
+ 49772 |                       str_buf, last_index, str->len,
+       |                                ^~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49801:64: warning: implicit conversion loses integer precision: 'long' to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 49801 |                                js_int32((capture[1] - str_buf) >> shift)) < 0)
+       |                                ~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49820:40: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 49820 |         index = (capture[0] - str_buf) >> shift;
+       |               ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49848:46: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 49848 |                 start = (match[0] - str_buf) >> shift;
+       |                       ~ ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49849:44: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 49849 |                 end = (match[1] - str_buf) >> shift;
+       |                     ~ ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:49992:33: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 49991 |         ret = lre_exec(capture, re_bytecode,
+       |               ~~~~~~~~
+ 49992 |                        str_buf, last_index, str->len, shift, ctx);
+       |                                 ^~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50018:40: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 50018 |         start = (capture[0] - str_buf) >> shift;
+       |               ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50019:38: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 50019 |         end = (capture[1] - str_buf) >> shift;
+       |             ~ ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50535:69: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 50535 |             if (JS_DefinePropertyValueInt64(ctx, tab, n++, js_int32(position), JS_PROP_C_W_E | JS_PROP_THROW) < 0)
+       |                                                            ~~~~~~~~ ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50558:32: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 50558 |             args[2] = js_int32(position);
+       |                       ~~~~~~~~ ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50569:61: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 50569 |             string_buffer_concat(b, sp, nextSourcePosition, position);
+       |             ~~~~~~~~~~~~~~~~~~~~                            ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50571:43: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 50571 |             nextSourcePosition = position + JS_VALUE_GET_STRING(matched)->len;
+       |                                ~ ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50725:17: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 50725 |             q = string_advance_index(strp, q, unicodeMatching);
+       |               ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50732:21: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 50732 |                 q = string_advance_index(strp, q, unicodeMatching);
+       |                   ~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:50742:21: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 50742 |                 p = e;
+       |                   ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:51163:57: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51161 |             json_parse_record_init_primitive(ctx, pr, val,
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51162 |                                              s->token.ptr - s->buf_start,
+ 51163 |                                              s->buf_ptr - s->token.ptr);
+       |                                              ~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51162:59: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51161 |             json_parse_record_init_primitive(ctx, pr, val,
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51162 |                                              s->token.ptr - s->buf_start,
+       |                                              ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51173:57: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51171 |             json_parse_record_init_primitive(ctx, pr, val,
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51172 |                                              s->token.ptr - s->buf_start,
+ 51173 |                                              s->buf_ptr - s->token.ptr);
+       |                                              ~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51172:59: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51171 |             json_parse_record_init_primitive(ctx, pr, val,
+       |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51172 |                                              s->token.ptr - s->buf_start,
+       |                                              ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51185:61: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51183 |                 json_parse_record_init_primitive(ctx, pr, val,
+       |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51184 |                                                  s->token.ptr - s->buf_start,
+ 51185 |                                                  s->buf_ptr - s->token.ptr);
+       |                                                  ~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51184:63: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51183 |                 json_parse_record_init_primitive(ctx, pr, val,
+       |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51184 |                                                  s->token.ptr - s->buf_start,
+       |                                                  ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51192:61: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51190 |                 json_parse_record_init_primitive(ctx, pr, val,
+       |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51191 |                                                  s->token.ptr - s->buf_start,
+ 51192 |                                                  s->buf_ptr - s->token.ptr);
+       |                                                  ~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:51191:63: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 51190 |                 json_parse_record_init_primitive(ctx, pr, val,
+       |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 51191 |                                                  s->token.ptr - s->buf_start,
+       |                                                  ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:52795:24: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 52795 |             tab_size = new_size;
+       |                      ~ ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:53394:46: warning: implicit conversion loses integer precision: 'uintptr_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 53394 |         h = (uintptr_t)JS_VALUE_GET_PTR(key) * 3163;
+       |           ~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:58587:24: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 58587 |             shift = 64 - bits;
+       |                   ~ ~~~^~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:58594:44: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 58594 |             res = __JS_NewShortBigInt(ctx, v);
+       |                   ~~~~~~~~~~~~~~~~~~~      ^
+<worktree>/Sources/CQuickJS/quickjs.c:58604:19: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 58604 |             len = len64;
+       |                 ~ ^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:58636:19: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 58636 |             len = len64;
+       |                 ~ ^~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:59144:25: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 59144 |     abuf->byte_length = len;
+       |                       ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:59145:39: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 59145 |     abuf->max_byte_length = max_len ? *max_len : -1;
+       |                           ~           ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:59153:58: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 59153 |                                                  max_int(sab_alloc_len, 1));
+       |                                                  ~~~~~~~ ^~~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:59159:50: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int' [-Wshorten-64-to-32]
+ 59159 |             abuf->data = js_mallocz(ctx, max_int(len, 1));
+       |                                          ~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:59528:34: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 59528 |                 ta->length = len - ta->offset;
+       |                            ~ ~~~~^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:59537:55: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 59537 |                 p->u.array.count = (len - ta->offset) >> size_log2;
+       |                                  ~ ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:59675:29: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 59675 |         abuf->byte_length = len;
+       |                           ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:59681:43: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 59681 |                                   max_int(len, 1));
+       |                                   ~~~~~~~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:59686:29: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 59686 |         abuf->byte_length = len;
+       |                           ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:60096:58: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 60096 |         } else if (JS_SetPropertyUint32(ctx, dst, offset + i, val) < 0) {
+       |                    ~~~~~~~~~~~~~~~~~~~~           ~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:60405:32: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 60405 |             args[1] = js_int32(k);
+       |                       ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:60574:42: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 60574 |             p->u.array.u.uint32_ptr[k] = v64;
+       |                                        ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:60679:17: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'int' [-Wshorten-64-to-32]
+ 60679 |             k = k1;
+       |               ~ ^~
+<worktree>/Sources/CQuickJS/quickjs.c:60795:30: warning: implicit conversion loses integer precision: 'long' to 'int' [-Wshorten-64-to-32]
+ 60795 |                     res = pp - pv;
+       |                         ~ ~~~^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:60835:17: warning: implicit conversion loses integer precision: 'int64_t' (aka 'long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 60835 |             v = v64;
+       |               ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:61504:32: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61504 |                 array_idx[i] = i;
+       |                              ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:61505:28: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 61505 |             tsc.elt_size = elt_size;
+       |                          ~ ^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:61665:18: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61665 |     ta->offset = offset;
+       |                ~ ^~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:61666:22: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61666 |     ta->length = len << size_log2;
+       |                ~ ~~~~^~~~~~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:61670:24: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61670 |     p->u.array.count = len;
+       |                      ~ ^~~
+<worktree>/Sources/CQuickJS/quickjs.c:61983:29: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61983 |     len = abuf->byte_length - offset;
+       |         ~ ~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:61990:15: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 61990 |         len = l;
+       |             ~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:62008:33: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 62008 |         len = abuf->byte_length - offset;
+       |             ~ ~~~~~~~~~~~~~~~~~~^~~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:62023:18: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 62023 |     ta->offset = offset;
+       |                ~ ^~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:62559:27: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 62559 |             uint32_t v1 = v;
+       |                      ~~   ^
+<worktree>/Sources/CQuickJS/quickjs.c:62590:24: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'int32_t' (aka 'int') [-Wshorten-64-to-32]
+ 62590 |         ret = js_int32(a);
+       |               ~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:62593:25: warning: implicit conversion loses integer precision: 'uint64_t' (aka 'unsigned long long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 62593 |         ret = js_uint32(a);
+       |               ~~~~~~~~~ ^
+<worktree>/Sources/CQuickJS/quickjs.c:63535:65: warning: implicit conversion loses integer precision: 'long' to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 63534 |         line_num1 = find_line_num(ctx, b,
+       |                     ~~~~~~~~~~~~~
+ 63535 |                                   sf->cur_pc - b->byte_code_buf - 1,
+       |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+<worktree>/Sources/CQuickJS/quickjs.c:64056:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 64056 |     ostr = js_alloc_string(ctx, out_len, 0);
+       |            ~~~~~~~~~~~~~~~      ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64063:17: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 64063 |     ostr->len = out_len;
+       |               ~ ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64125:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 64125 |     ostr = js_alloc_string(ctx, out_cap, 0);
+       |            ~~~~~~~~~~~~~~~      ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64140:17: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 64140 |     ostr->len = out_len;
+       |               ~ ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64552:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 64552 |     ostr = js_alloc_string(ctx, out_len, 0);
+       |            ~~~~~~~~~~~~~~~      ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64565:17: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 64565 |     ostr->len = written;
+       |               ~ ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64588:33: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'int' [-Wshorten-64-to-32]
+ 64588 |     ostr = js_alloc_string(ctx, out_len, 0);
+       |            ~~~~~~~~~~~~~~~      ^~~~~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64697:23: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 64697 |             js_uint32(read), JS_PROP_C_W_E) < 0)
+       |             ~~~~~~~~~ ^~~~
+<worktree>/Sources/CQuickJS/quickjs.c:64700:23: warning: implicit conversion loses integer precision: 'size_t' (aka 'unsigned long') to 'uint32_t' (aka 'unsigned int') [-Wshorten-64-to-32]
+ 64700 |             js_uint32(written), JS_PROP_C_W_E) < 0)
+       |             ~~~~~~~~~ ^~~~~~~
+247 warnings generated.
+[833 / 873] SweetCookieKit
+[840 / 874] CodexBarCore
+[845 / 880]
+[846 / 880]
+<worktree>/Sources/CodexBarCore/ManagedCodexAccountLock.swift:38:42: warning: 'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:) [#DeprecatedDeclaration]
+36 |         let descriptor = try self.acquire(url)
+37 |         defer { _ = flock(descriptor, LOCK_UN); _ = close(descriptor) }
+38 |         return try await self.$heldPaths.withValue(
+   |                                          `- warning: 'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:) [#DeprecatedDeclaration]
+39 |             self.heldPaths.union([url.standardizedFileURL.path]), operation: operation)
+40 |     }
+
+<worktree>/Sources/CodexBarCore/Providers/ProviderInteractionContext.swift:31:35: warning: 'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:) [#DeprecatedDeclaration]
+29 |         // TaskLocal.withValue mis-nests task allocations in the macOS 14 backdeployment thunk.
+30 |         let requestID: UUID? = UUID()
+31 |         return try await self.$id.withValue(requestID, operation: operation)
+   |                                   `- warning: 'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:) [#DeprecatedDeclaration]
+32 |     }
+33 | }
+
+<worktree>/Sources/CodexBarCore/Vendored/CostUsage/CostUsageClaudeJSON.swift:146:46: warning: 'unsafeBitCast' from 'AnyObject' to 'NSDictionary' can be replaced with 'unsafeDowncast'
+144 |         if let decoded {
+145 |             guard CFGetTypeID(decoded) == Self.dictionaryID else { return nil }
+146 |             return ClaudeJSONObject(decoded: unsafeBitCast(decoded, to: NSDictionary.self))
+    |                                              `- warning: 'unsafeBitCast' from 'AnyObject' to 'NSDictionary' can be replaced with 'unsafeDowncast'
+147 |         }
+148 |         #endif
+
+<worktree>/Sources/CodexBarCore/Vendored/CostUsage/CostUsageClaudeJSON.swift:157:29: warning: 'unsafeBitCast' from 'AnyObject' to 'CFArray' can be replaced with 'unsafeDowncast'
+155 |             guard CFGetTypeID(decoded) == Self.arrayID else { return false }
+156 |             return withExtendedLifetime(decoded) {
+157 |                 let array = unsafeBitCast(decoded, to: CFArray.self)
+    |                             `- warning: 'unsafeBitCast' from 'AnyObject' to 'CFArray' can be replaced with 'unsafeDowncast'
+158 |                 for index in 0..<CFArrayGetCount(array) {
+159 |                     guard let pointer = CFArrayGetValueAtIndex(array, index),
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[847 / 880] CodexBarCore
+[849 / 880] CodexBarCore
+[856 / 885] CodexBarClaudeWebProbe-product
+[857 / 885] CodexBarCLI-product
+[859 / 898] CodexBar-product
+[860 / 899] CodexBarClaudeWebProbe-product
+[861 / 900] CodexBarCLI-product
+[862 / 900] CodexBarCostStoreCrashProbe-product
+[866 / 900]
+[870 / 904]
+[874 / 904]
+[879 / 904] CodexBarCore
+[883 / 904] CodexBarCore-product
+[885 / 904] CodexBarCore-product
+<worktree>/Sources/CodexBarWidget/CodexBarWidgetProvider.swift:114:48: warning: main actor-isolated static property 'kind' can not be referenced from a nonisolated context
+110 |     }
+111 | 
+112 |     func switchProvider(saveSelection: (UsageProvider) -> Void, reloadTimelines: (String) -> Void) {
+    |          `- note: add '@MainActor' to make instance method 'switchProvider(saveSelection:reloadTimelines:)' part of global actor 'MainActor'
+113 |         saveSelection(self.provider.provider)
+114 |         reloadTimelines(CodexBarSwitcherWidget.kind)
+    |                                                `- warning: main actor-isolated static property 'kind' can not be referenced from a nonisolated context
+115 |     }
+116 | }
+
+<worktree>/Sources/CodexBarWidget/CodexBarWidgetBundle.swift:19:16: note: static property declared here
+ 17 | 
+ 18 | struct CodexBarSwitcherWidget: Widget {
+ 19 |     static let kind = "CodexBarSwitcherWidget"
+    |                `- note: static property declared here
+ 20 | 
+ 21 |     var body: some WidgetConfiguration {
+
+<worktree>/Sources/CodexBarWidget/WidgetDesignSystem.swift:73:49: warning: Storing a closure in '@Entry var widgetProviderSelectionOverride' may invalidate dependents on every update because closures may not be comparable. (from macro 'Entry ')
+ 71 | 
+ 72 |     /// Native previews keep selection local instead of writing shared widget preferences.
+ 73 |     @Entry var widgetProviderSelectionOverride: ((UsageProvider) -> Void)?
+    |                                                 `- warning: Storing a closure in '@Entry var widgetProviderSelectionOverride' may invalidate dependents on every update because closures may not be comparable. (from macro 'Entry ')
+ 74 | }
+ 75 | 
+[886 / 904] CodexBarWidget-product
+[888 / 904] CodexBarWidget-product
+[890 / 904] CodexBarClaudeWebProbe-product
+[891 / 904] CodexBarWidget-product
+[892 / 904] CodexBarCore-product
+<worktree>/Sources/CodexBarCLI/CLIIO.swift:107:16: warning: 'init(decodingCString:as:)' is deprecated: Use String(decoding: array, as: Encoding.self) instead, after truncating the null termination. [#DeprecatedDeclaration]
+105 |         guard _NSGetExecutablePath(&buffer, &size) == 0 else { return nil }
+106 |         let bytes = buffer.map { UInt8(bitPattern: $0) }
+107 |         return String(decodingCString: bytes, as: UTF8.self)
+    |                `- warning: 'init(decodingCString:as:)' is deprecated: Use String(decoding: array, as: Encoding.self) instead, after truncating the null termination. [#DeprecatedDeclaration]
+108 |         #elseif os(Linux)
+109 |         let path = "/proc/self/exe"
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[895 / 904] CodexBarCLI-product
+[897 / 904] CodexBarCLI-product
+[898 / 904] CodexBarCLI-product
+<worktree>/Sources/CodexBar/AgentSessionsStore.swift:58:13: warning: 'nonisolated(unsafe)' has no effect on property 'powerAssertionID', consider using 'nonisolated'
+ 56 |     private let remoteFetcher: RemoteSessionFetcher
+ 57 |     private let powerAssertion: AgentSessionPowerAssertion
+ 58 |     private nonisolated(unsafe) var powerAssertionID: UInt32? // Read last in deinit: its getter escapes self.
+    |             `- warning: 'nonisolated(unsafe)' has no effect on property 'powerAssertionID', consider using 'nonisolated'
+ 59 |     private let periodicSleep: PeriodicSleep
+ 60 |     private let powerState: PowerState
+
+<worktree>/Sources/CodexBar/Menu/MenuSwitchFlickerProbe.swift:144:29: warning: 'CGWindowListCreateImage' was deprecated in macOS 14.0: Please use ScreenCaptureKit instead. [#DeprecatedDeclaration]
+142 |                     / 1_000_000
+143 |                 // Include framing so the window shadow / material edge is captured too.
+144 |                 let image = CGWindowListCreateImage(
+    |                             `- warning: 'CGWindowListCreateImage' was deprecated in macOS 14.0: Please use ScreenCaptureKit instead. [#DeprecatedDeclaration]
+145 |                     .null,
+146 |                     .optionIncludingWindow,
+
+<worktree>/Sources/CodexBar/Providers/Claude/UsageStore+ClaudeDebug.swift:132:50: warning: string interpolation produces a debug description for an optional value; did you mean to make this explicit?
+130 | 
+131 |                     let sessionReset = web.sessionResetsAt?.description ?? "nil"
+132 |                     lines.append("session_used=\(web.sessionPercentUsed)% resetsAt=\(sessionReset)")
+    |                                                  |   |- note: use a default value parameter to avoid this warning
+    |                                                  |   |- note: provide a default value to avoid this warning
+    |                                                  |   `- note: use 'String(describing:)' to silence this warning
+    |                                                  `- warning: string interpolation produces a debug description for an optional value; did you mean to make this explicit?
+133 | 
+134 |                     if let weekly = web.weeklyPercentUsed {
+
+<worktree>/Sources/CodexBar/Sync/CloudSyncCoordinator.swift:96:13: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+ 94 |         let config = self.settings.configSnapshot
+ 95 |         Task {
+ 96 |             await self.engine.localUserConfigurationDidChange(config)
+    |             `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+ 97 |             await self.engine.scheduleConfigurationPush()
+ 98 |         }
+
+<worktree>/Sources/CodexBar/Sync/CloudSyncCoordinator.swift:97:13: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+ 95 |         Task {
+ 96 |             await self.engine.localUserConfigurationDidChange(config)
+ 97 |             await self.engine.scheduleConfigurationPush()
+    |             `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+ 98 |         }
+ 99 |     }
+
+<worktree>/Sources/CodexBar/Sync/CloudSyncCoordinator.swift:158:21: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+156 |                     await self.engine.setEnabled(enabled)
+157 |                 } else {
+158 |                     await self.engine.localUserPreferencesDidChange(self.settings.syncedPreferences)
+    |                     `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+159 |                     await self.engine.localIncludeSecretsDidChange(
+160 |                         self.settings.iCloudSyncIncludeSecrets,
+
+<worktree>/Sources/CodexBar/Sync/CloudSyncCoordinator.swift:159:21: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+157 |                 } else {
+158 |                     await self.engine.localUserPreferencesDidChange(self.settings.syncedPreferences)
+159 |                     await self.engine.localIncludeSecretsDidChange(
+    |                     `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+160 |                         self.settings.iCloudSyncIncludeSecrets,
+161 |                         config: self.settings.configSnapshot)
+
+<worktree>/Sources/CodexBar/Sync/CloudSyncCoordinator.swift:162:21: warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+160 |                         self.settings.iCloudSyncIncludeSecrets,
+161 |                         config: self.settings.configSnapshot)
+162 |                     await self.engine.scheduleConfigurationPush()
+    |                     `- warning: no 'async' operations occur within 'await' expression [#UnnecessaryEffectMarker]
+163 |                 }
+164 |             }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[899 / 904] CodexBar-product
+[901 / 904] CodexBar-product
+[902 / 904] CodexBar-product
+Build complete! (521.49 sec)
+bg: <worktree> runs full suites and builds on CI (load-watch ci); djbclark's approval ticket 5345ec7e until Sun Nov 29 2026 11:45 AM EST covers this local run (bgrun approve-local status).
+bg: holding for load or memory churn above the load-watch limit (load 18.28) (10 cores); will wait up to 6 h (normal: do not kill or retry)
+Building CodexBarWidget Xcode extension (Release, arm64).
+Still building CodexBarWidget extension (60s)...
+Still building CodexBarWidget extension (120s)...
+Still building CodexBarWidget extension (180s)...
+Still building CodexBarWidget extension (240s)...
+Still building CodexBarWidget extension (300s)...
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/B: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Frameworks/Sparkle.framework: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Helpers/CodexBarCLI: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/Helpers/CodexBarClaudeWatchdog: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/PlugIns/CodexBarWidget.appex/Contents/MacOS/CodexBarWidget: replacing existing signature
+<worktree>/.build/package/CodexBar.app/Contents/PlugIns/CodexBarWidget.appex: replacing existing signature
+<worktree>/.build/package/CodexBar.app: replacing existing signature
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Autoupdate
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Autoupdate
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Updater.app
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Updater.app
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Downloader.xpc
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Installer.xpc
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Downloader.xpc
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Installer.xpc
+<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework: valid on disk
+<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework: satisfies its Designated Requirement
+--prepared:<worktree>/CodexBar.app/Contents/PlugIns/CodexBarWidget.appex
+--validated:<worktree>/CodexBar.app/Contents/PlugIns/CodexBarWidget.appex
+--prepared:<worktree>/CodexBar.app/Contents/Helpers/CodexBarClaudeWatchdog
+--validated:<worktree>/CodexBar.app/Contents/Helpers/CodexBarClaudeWatchdog
+--prepared:<worktree>/CodexBar.app/Contents/Helpers/CodexBar_CodexBarCore.bundle
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/.
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Autoupdate
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Autoupdate
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Updater.app
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/Updater.app
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Installer.xpc
+--prepared:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Downloader.xpc
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Installer.xpc
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/XPCServices/Downloader.xpc
+--validated:<worktree>/CodexBar.app/Contents/Helpers/CodexBar_CodexBarCore.bundle
+--validated:<worktree>/CodexBar.app/Contents/Frameworks/Sparkle.framework/Versions/Current/.
+--prepared:<worktree>/CodexBar.app/Contents/Helpers/CodexBarCLI
+--validated:<worktree>/CodexBar.app/Contents/Helpers/CodexBarCLI
+<worktree>/CodexBar.app: valid on disk
+<worktree>/CodexBar.app: satisfies its Designated Requirement
+Launch smoke check: probing packaged Helpers CLI resource loads with <worktree> unreadable.
+Launch smoke check: Helpers CLI resource probe OK.
+Launch smoke check: probing symlinked Helpers CLI resource loads with <worktree> unreadable.
+Launch smoke check: symlinked Helpers CLI resource probe OK.
+Launch smoke check: probing packaged resource loads with <worktree> unreadable.
+Launch smoke check: resource probe OK.
+Launch smoke check: probing cold WebKit cache maintenance.
+Launch smoke check: cold WebKit maintenance OK.
+Launch smoke check: running packaged binary with <worktree> unreadable for 6s.
+Launch smoke check OK: packaged app survived 6s without the build checkout.
+Created <worktree>/CodexBar.app

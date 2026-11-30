@@ -1,0 +1,276 @@
+{
+  "scenario": "Open two distinct packaged paths with the same bundle ID in Aqua",
+  "assertion": "The first AppKit PID survives and is the only matching process for at least two seconds after a 12-second settle window.",
+  "guest_os": "macOS 27.2 (26B123)",
+  "keychain_access_disabled": true,
+  "synthetic_guest_configuration": true,
+  "harness_sha256": "b6d6c8294e38301e1027e5135f3292f3788c8521afebfe7c08c09e0cb0af30e5",
+  "cases": {
+    "base": {
+      "revision": "base",
+      "ran_at_utc": "2026-11-29T22:12:18.146Z",
+      "bundle_id": "com.steipete.codexbar",
+      "settle_seconds": 12,
+      "required_liveness_seconds": 2,
+      "before": [],
+      "observations": [
+        {
+          "after_second_seconds": 0.143,
+          "apps": [
+            {
+              "pid": 679,
+              "bundle": "<guest>/duplicate-regression/base/first/CodexBar.app",
+              "finished_launching": true
+            },
+            {
+              "pid": 716,
+              "bundle": "<guest>/duplicate-regression/base/second/CodexBar.app",
+              "finished_launching": false
+            }
+          ]
+        },
+        {
+          "after_second_seconds": 1.61,
+          "apps": [
+            {
+              "pid": 679,
+              "bundle": "<guest>/duplicate-regression/base/first/CodexBar.app",
+              "finished_launching": true
+            },
+            {
+              "pid": 716,
+              "bundle": "<guest>/duplicate-regression/base/second/CodexBar.app",
+              "finished_launching": true
+            }
+          ]
+        }
+      ],
+      "first_launch": {
+        "command": [
+          "/usr/bin/open",
+          "-n",
+          "-g",
+          "--stdout",
+          "<guest>/duplicate-regression/base/first.trace",
+          "--stderr",
+          "<guest>/duplicate-regression/base/first.trace",
+          "--env",
+          "CODEXBAR_CONFIG=<guest>/config.json",
+          "--env",
+          "CODEXBAR_DISABLE_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_SUPPRESS_TEST_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_TEST_CODEX_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_TEST_SESSION_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_STATUS_ITEM_DIAGNOSTICS=1",
+          "--env",
+          "SWIFT_TESTING=1",
+          "<guest>/duplicate-regression/base/first/CodexBar.app"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.32
+      },
+      "first_appkit": {
+        "pid": 679,
+        "bundle": "<guest>/duplicate-regression/base/first/CodexBar.app",
+        "finished_launching": true,
+        "elapsed_seconds": 2.96
+      },
+      "second_launch": {
+        "command": [
+          "/usr/bin/open",
+          "-n",
+          "-g",
+          "--stdout",
+          "<guest>/duplicate-regression/base/second.trace",
+          "--stderr",
+          "<guest>/duplicate-regression/base/second.trace",
+          "--env",
+          "CODEXBAR_CONFIG=<guest>/config.json",
+          "--env",
+          "CODEXBAR_DISABLE_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_SUPPRESS_TEST_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_TEST_CODEX_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_TEST_SESSION_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_STATUS_ITEM_DIAGNOSTICS=1",
+          "--env",
+          "SWIFT_TESTING=1",
+          "<guest>/duplicate-regression/base/second/CodexBar.app"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.135
+      },
+      "liveness_observed_seconds": 2.025,
+      "apps_after_settle": [
+        {
+          "pid": 679,
+          "bundle": "<guest>/duplicate-regression/base/first/CodexBar.app",
+          "finished_launching": true
+        },
+        {
+          "pid": 716,
+          "bundle": "<guest>/duplicate-regression/base/second/CodexBar.app",
+          "finished_launching": true
+        }
+      ],
+      "assertion": {
+        "status": "fail",
+        "exit_code": 1
+      },
+      "cleanup": [
+        {
+          "pid": 679,
+          "quit_requested": true
+        },
+        {
+          "pid": 716,
+          "quit_requested": true
+        }
+      ],
+      "after_cleanup": [],
+      "ran_at_america_new_york": "2026-11-29T17:12:18.146-05:00",
+      "package": {
+        "commit": "a26ca57b518667a659d69524c473af2735069612",
+        "bundle_commit": "a26ca57b5",
+        "bundle_identifier": "com.steipete.codexbar",
+        "version": "0.85.1",
+        "build": "179",
+        "strict_signature_verified": true,
+        "archive_sha256": "d074dc0048aeed73a5d56e1f3ddd706919d96fa7da9f75c34775ff4e10b5e141"
+      }
+    },
+    "fix": {
+      "revision": "fix",
+      "ran_at_utc": "2026-11-29T22:12:35.494Z",
+      "bundle_id": "com.steipete.codexbar",
+      "settle_seconds": 12,
+      "required_liveness_seconds": 2,
+      "before": [],
+      "observations": [
+        {
+          "after_second_seconds": 0.12,
+          "apps": [
+            {
+              "pid": 773,
+              "bundle": "<guest>/duplicate-regression/fix/first/CodexBar.app",
+              "finished_launching": true
+            },
+            {
+              "pid": 777,
+              "bundle": "<guest>/duplicate-regression/fix/second/CodexBar.app",
+              "finished_launching": false
+            }
+          ]
+        },
+        {
+          "after_second_seconds": 1.658,
+          "apps": [
+            {
+              "pid": 773,
+              "bundle": "<guest>/duplicate-regression/fix/first/CodexBar.app",
+              "finished_launching": true
+            }
+          ]
+        }
+      ],
+      "first_launch": {
+        "command": [
+          "/usr/bin/open",
+          "-n",
+          "-g",
+          "--stdout",
+          "<guest>/duplicate-regression/fix/first.trace",
+          "--stderr",
+          "<guest>/duplicate-regression/fix/first.trace",
+          "--env",
+          "CODEXBAR_CONFIG=<guest>/config.json",
+          "--env",
+          "CODEXBAR_DISABLE_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_SUPPRESS_TEST_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_TEST_CODEX_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_TEST_SESSION_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_STATUS_ITEM_DIAGNOSTICS=1",
+          "--env",
+          "SWIFT_TESTING=1",
+          "<guest>/duplicate-regression/fix/first/CodexBar.app"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.107
+      },
+      "first_appkit": {
+        "pid": 773,
+        "bundle": "<guest>/duplicate-regression/fix/first/CodexBar.app",
+        "finished_launching": true,
+        "elapsed_seconds": 1.815
+      },
+      "second_launch": {
+        "command": [
+          "/usr/bin/open",
+          "-n",
+          "-g",
+          "--stdout",
+          "<guest>/duplicate-regression/fix/second.trace",
+          "--stderr",
+          "<guest>/duplicate-regression/fix/second.trace",
+          "--env",
+          "CODEXBAR_CONFIG=<guest>/config.json",
+          "--env",
+          "CODEXBAR_DISABLE_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_SUPPRESS_TEST_KEYCHAIN_ACCESS=1",
+          "--env",
+          "CODEXBAR_TEST_CODEX_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_TEST_SESSION_FILE_ISOLATION=1",
+          "--env",
+          "CODEXBAR_STATUS_ITEM_DIAGNOSTICS=1",
+          "--env",
+          "SWIFT_TESTING=1",
+          "<guest>/duplicate-regression/fix/second/CodexBar.app"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.11
+      },
+      "liveness_observed_seconds": 2.065,
+      "apps_after_settle": [
+        {
+          "pid": 773,
+          "bundle": "<guest>/duplicate-regression/fix/first/CodexBar.app",
+          "finished_launching": true
+        }
+      ],
+      "assertion": {
+        "status": "pass",
+        "exit_code": 0
+      },
+      "cleanup": [
+        {
+          "pid": 773,
+          "quit_requested": true
+        }
+      ],
+      "after_cleanup": [],
+      "ran_at_america_new_york": "2026-11-29T17:12:35.494-05:00",
+      "package": {
+        "commit": "f4891b39387dc8f3e62de5c9f4e71cec8dac8658",
+        "bundle_commit": "f4891b393",
+        "bundle_identifier": "com.steipete.codexbar",
+        "version": "0.85.1",
+        "build": "179",
+        "strict_signature_verified": true,
+        "archive_sha256": "8e1e935636bfd4f91b1345c7b4c7afe7f8c9d0f75d529698bffdd79abff4b645"
+      }
+    }
+  }
+}

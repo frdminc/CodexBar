@@ -1,0 +1,29 @@
+{
+  "tested_at": "2026-11-29T09:49:56.255084-05:00",
+  "old_v085": [
+    {
+      "pid": 79243,
+      "bundle": "<proof>/qa-old/CodexBar Proof.app"
+    }
+  ],
+  "installed": [
+    {
+      "pid": 85619,
+      "bundle": "/Applications/CodexBar.app"
+    }
+  ],
+  "command": "sleep 1; open -n -g -W",
+  "old_quit_requested_after_s": 2.807,
+  "old_gone_observed_after_s": 3.07,
+  "helper_exit_while_old_alive": 0,
+  "helper_exit": 0,
+  "registered_after": [],
+  "settings_before": {
+    "mergeIcons": 1,
+    "codexEnabled": true
+  },
+  "settings_after": {
+    "mergeIcons": 1,
+    "codexEnabled": true
+  }
+}

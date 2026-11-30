@@ -1,0 +1,12 @@
+0.63.0
+Running SwiftFormat...
+(lint mode - no files will be changed.)
+Reading config file at <worktree>/.swiftformat
+SwiftFormat completed in 0.01s.
+0/3 files require formatting.
+0.65.1
+Linting Swift files at paths Sources/CodexBar/CodexBarSingleInstance.swift, Sources/CodexBar/HomebrewUpdater.swift, Tests/CodexBarTests/CodexBarLaunchModeTests.swift
+Linting 'CodexBarSingleInstance.swift' (1/3)
+Linting 'CodexBarLaunchModeTests.swift' (2/3)
+Linting 'HomebrewUpdater.swift' (3/3)
+Done linting! Found 0 violations, 0 serious in 3 files.

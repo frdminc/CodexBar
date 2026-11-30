@@ -1,0 +1,3 @@
+Replacement PID 91236 sampled in AppKit after the liveness check.
++             81 NSApplicationMain  (in AppKit) + 880
++               81 -[NSApplication run]  (in AppKit) + 396

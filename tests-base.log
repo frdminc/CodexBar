@@ -1,0 +1,11 @@
+base a26ca57b518667a659d69524c473af2735069612
+Command: /usr/bin/swift test -j 3 --filter CodexBarLaunchModeTests
+Exit: 0
+Singleton implementation and singleton tests are absent on base.
+✔ Test "hook event is recognized among other arguments" passed after 0.001 seconds.
+✔ Test "similar argument still starts the application" passed after 0.001 seconds.
+✔ Test "hook event launch skips application initialization" passed after 0.001 seconds.
+✔ Test "normal launch starts the application" passed after 0.001 seconds.
+✔ Test "app allocator policy does not remain in the inherited environment" passed after 0.001 seconds.
+✔ Suite CodexBarLaunchModeTests passed after 0.001 seconds.
+✔ Test run with 5 tests in 1 suite passed after 0.001 seconds.

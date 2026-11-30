@@ -1,0 +1,40 @@
+Local fix f4891b39387dc8f3e62de5c9f4e71cec8dac8658
+Command: /usr/bin/swift test -j 3 --filter 'CodexBarLaunchModeTests|HomebrewUpdaterControllerTests'
+Exit: 0
+✔ Test "stale local tap cannot report an incomplete upgrade as success" passed after 0.004 seconds.
+✔ Test "newer cask version is offered for install" passed after 0.004 seconds.
+✔ Test "disabling checks invalidates an update notice awaiting submission" passed after 0.005 seconds.
+✔ Test "successful upgrade relaunches the app" passed after 0.005 seconds.
+✔ Test "matching cask version reports up to date" passed after 0.005 seconds.
+✔ Test "upgrade that leaves the version unchanged fails without relaunching" passed after 0.005 seconds.
+✔ Test "starting an upgrade invalidates an update notice even when the upgrade fails" passed after 0.005 seconds.
+✔ Test "app allocator policy does not remain in the inherited environment" passed after 0.005 seconds.
+✔ Test "failed check keeps the update and exposes recovery" passed after 0.006 seconds.
+✔ Test "automatic checks announce newer releases while manual checks stay in the page" passed after 0.006 seconds.
+✔ Test "older remote tap is not offered as a downgrade" passed after 0.006 seconds.
+✔ Test "failed background checks do not announce a previously found version" passed after 0.006 seconds.
+✔ Test "failed initial check exposes the error for manual recovery" passed after 0.006 seconds.
+✔ Test "disabled automatic checks and up to date versions do not notify" passed after 0.007 seconds.
+✔ Test "missing brew surfaces a failure" passed after 0.007 seconds.
+✔ Test "unknown cask ownership fails without inventing a recovery target" passed after 0.007 seconds.
+✔ Test "stable release supersedes its prerelease" passed after 0.024 seconds.
+✔ Test "the first launch holds the single instance lock" passed after 0.024 seconds.
+✔ Test "version parsing preserves whitespace and ignores unrelated declarations" passed after 0.024 seconds.
+✔ Test "starting with automatic checks disabled retires a notice from the previous launch" passed after 0.024 seconds.
+✔ Test "menu offers available update and shows install progress" passed after 0.024 seconds.
+✔ Test "brew environment puts the brew prefix first on PATH" passed after 0.024 seconds.
+✔ Test "allow multiple instances bypasses the lock" passed after 0.024 seconds.
+✔ Test "similar argument still starts the application" passed after 0.024 seconds.
+✔ Test "parses the version declared by the cask" passed after 0.024 seconds.
+✔ Test "hook event is recognized among other arguments" passed after 0.024 seconds.
+✔ Test "update status changes notify menu observers" passed after 0.024 seconds.
+✔ Test "normal launch starts the application" passed after 0.024 seconds.
+✔ Test "compares versions numerically" passed after 0.024 seconds.
+✔ Test "a second launch yields to the running instance" passed after 0.024 seconds.
+✔ Test "release and debug bundles hold independent locks" passed after 0.024 seconds.
+✔ Test "hook event launch skips application initialization" passed after 0.024 seconds.
+✔ Test "concurrent install and check cannot overlap an upgrade" passed after 0.024 seconds.
+✔ Test "recovery command follows the selected cask" with 2 test cases passed after 0.024 seconds.
+✔ Suite CodexBarLaunchModeTests passed after 0.024 seconds.
+✔ Suite HomebrewUpdaterControllerTests passed after 0.024 seconds.
+✔ Test run with 34 tests in 2 suites passed after 0.025 seconds.

@@ -1,0 +1,90 @@
+[
+  {
+    "stage": "will-finish-launching",
+    "identity": "",
+    "visible": false,
+    "windowFrame": "{{0, 0}, {0, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "did-finish-launching",
+    "identity": "",
+    "visible": false,
+    "windowFrame": "{{0, 0}, {0, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "created",
+    "identity": "Item-0",
+    "visible": true,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "named",
+    "identity": "codexbar-merged",
+    "visible": false,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "sized",
+    "identity": "codexbar-merged",
+    "visible": false,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "created",
+    "identity": "Item-1",
+    "visible": true,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "named",
+    "identity": "codexbar-codex",
+    "visible": true,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  },
+  {
+    "stage": "sized",
+    "identity": "codexbar-codex",
+    "visible": true,
+    "windowFrame": "{{0, 0}, {8, 0}}",
+    "screens": [
+      "{{0, 0}, {1496, 967}}"
+    ],
+    "git": "f4891b393",
+    "bundle": "com.steipete.codexbar.proof5209"
+  }
+]

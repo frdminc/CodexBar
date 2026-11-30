@@ -1,0 +1,55 @@
+{
+  "ran_at_america_new_york": "2026-11-29T11:19:36.499-05:00",
+  "guest_os": "macOS 27.2 (26B123)",
+  "graphical_session": "Aqua",
+  "keychain_access_disabled": true,
+  "settings_source": "synthetic guest configuration",
+  "relaunch_script_sha256": "8aeca423d6dd2c640f4c32c37f70baa614045d96787a70f13c6911560f3391c2",
+  "ran_at_utc": "2026-11-29T16:19:36.499Z",
+  "command": "/bin/sh -c <captured Homebrew wait script> <v0.85.1 bundle> <old PID>",
+  "launch_bundle_id": "com.steipete.codexbar",
+  "before": [
+    {
+      "pid": 882,
+      "bundle": "<guest>/v0.85.0/CodexBar.app",
+      "finished": true,
+      "version": "0.85.0",
+      "build": "178",
+      "commit": "5dd48ca"
+    }
+  ],
+  "helper_waiting_while_old_alive": true,
+  "quit_requested_seconds": 3.01,
+  "old_pid_gone_observed_seconds": 3.375,
+  "helper_exit": 0,
+  "replacement_finished_observed_seconds": 8.955,
+  "after": [
+    {
+      "pid": 1050,
+      "bundle": "<guest>/v0.85.1/CodexBar.app",
+      "finished": true,
+      "version": "0.85.1",
+      "build": "179",
+      "commit": "f4891b39387dc8f3e62de5c9f4e71cec8dac8658"
+    }
+  ],
+  "liveness_seconds": 2,
+  "settings_before": {
+    "mergeIcons": 1,
+    "menuBarColorByProvider": 1
+  },
+  "settings_after": {
+    "mergeIcons": 1,
+    "menuBarColorByProvider": 1
+  },
+  "screenshots": {
+    "before": {
+      "menu": "C-vm-before-menu.png",
+      "setting": "C-vm-before-setting.png"
+    },
+    "after": {
+      "menu": "C-vm-after-menu.png",
+      "setting": "C-vm-after-setting.png"
+    }
+  }
+}

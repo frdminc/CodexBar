@@ -1,0 +1,17 @@
+2026-11-29T09:38:31.680355-05:00
+Command: ['/bin/bash', 'Scripts/verify_packaged_app_launch.sh', '<proof>/original-head/CodexBar.app']
+before ['85619 /Applications/CodexBar.app/Contents/MacOS/CodexBar']
+Launch smoke check: probing packaged Helpers CLI resource loads with <worktree> unreadable.
+Launch smoke check: Helpers CLI resource probe OK.
+Launch smoke check: probing symlinked Helpers CLI resource loads with <worktree> unreadable.
+Launch smoke check: symlinked Helpers CLI resource probe OK.
+Launch smoke check: probing packaged resource loads with <worktree> unreadable.
+Launch smoke check: resource probe OK.
+Launch smoke check: probing cold WebKit cache maintenance.
+Launch smoke check: cold WebKit maintenance OK.
+Launch smoke check: running packaged binary with <worktree> unreadable for 6s.
+ERROR: Launch smoke check FAILED: packaged app exited within 6s of a direct launch.
+----- launch output (tail) -----
+--------------------------------
+smoke exit: 1 seconds: 3.639
+after ['85619 /Applications/CodexBar.app/Contents/MacOS/CodexBar']

@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-11-29T10:45:09.556239-05:00",
+  "git_commit": "f4891b39387dc8f3e62de5c9f4e71cec8dac8658",
+  "packaged_git_commit": "f4891b393",
+  "bundle_id": "com.steipete.codexbar",
+  "version": "0.85.1",
+  "build": "179",
+  "LSUIElement": true,
+  "LSMultipleInstancesProhibited": "absent",
+  "codesign_verify": 0
+}
