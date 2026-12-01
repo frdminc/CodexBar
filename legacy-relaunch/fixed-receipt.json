@@ -1,0 +1,62 @@
+{
+  "changed_in_place_at_seconds": 9.285,
+  "events": [
+    {
+      "app_pids": [
+        1154
+      ],
+      "elapsed_seconds": 0.03,
+      "legacy_shell_pids": [],
+      "old_running": 1
+    },
+    {
+      "app_pids": [
+        1154
+      ],
+      "elapsed_seconds": 9.285,
+      "legacy_shell_pids": [
+        1346
+      ],
+      "old_running": 1
+    },
+    {
+      "app_pids": [
+        1154,
+        1358
+      ],
+      "elapsed_seconds": 10.368,
+      "legacy_shell_pids": [],
+      "old_running": 1
+    },
+    {
+      "app_pids": [
+        1358
+      ],
+      "elapsed_seconds": 14.871,
+      "legacy_shell_pids": [],
+      "old_running": 0
+    }
+  ],
+  "old_alive_after_spawning_legacy_shell_seconds": 5.586,
+  "old_gone_at_seconds": 14.871,
+  "old_owned_legacy_shell_at_seconds": 9.285,
+  "old_pid": 1154,
+  "remained_running": [
+    1358
+  ],
+  "ran_at_utc": "2026-12-01T05:35:57Z",
+  "outgoing_version": "0.85.0 (178), release executable",
+  "incoming_commit": "8dec5cb5a036c621f48d6d868b27d893a3e95fa6",
+  "bundle_identifier": "com.steipete.codexbar",
+  "fixture": "Cask command shim performed the same-path bundle replacement; an on-disk plist version fixture exposed the Update button after v0.85.0 launched. The guest paused its actual loopback HTTP child to exercise AppKit deferred shutdown.",
+  "old_process_brew_commands": [
+    "update",
+    "info --json=v2 --cask homebrew/cask/codexbar",
+    "upgrade --cask homebrew/cask/codexbar"
+  ],
+  "replacement_finished_launching": true,
+  "settings_after": {
+    "menuBarColorByProvider": 1,
+    "mergeIcons": 1
+  }
+}
